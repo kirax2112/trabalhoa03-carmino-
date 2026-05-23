@@ -1,0 +1,294 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 900;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: white;
+}
+
+.conteiner {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    width: 100%;
+}
+.menulateral a{
+    color: white;
+}
+
+.menulateral {
+    background-color: blue;
+    width: 250px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 30px 0;
+}
+
+.opcoes-menu {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.menu-item {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+.conteudo-principal {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    gap: 15px;
+    max-width: calc(100% - 250px);
+}
+
+.card-topo {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px 20px;
+}
+
+.sistema-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logosistema {
+    background-color: blue;
+    width: 20px;
+    height: 20px;
+}
+
+.textosistema h2 {
+    font-size: 24px;
+    color: black;
+    font-weight: 900;
+}
+
+.textosistema p {
+    font-size: 14px;
+    color: gray;
+    margin-top: 2px;
+}
+
+.projeto-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.conteudo-projeto {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icone-projeto {
+    font-size: 22px;
+    background-color: white;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+.detalhes-projeto h3 {
+    font-size: 14px;
+    color: black;
+    font-weight: 600;
+}
+
+.meta-projeto {
+    display: flex;
+    gap: 15px;
+    font-size: 11px;
+    color: #4b5563;
+    margin-top: 2px;
+}
+
+.meta-projeto span {
+    display: inline-block;
+}
+
+.btn-voltar {
+    background-color: white;
+    border: 1px solid #d1d5db;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    cursor: pointer;
+    color: #1f2937;
+    font-weight: 500;
+}
+
+.acoes-documento {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.titulo-acoes {
+    font-size: 12px;
+    font-weight: 600;
+    color: gray;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.grupo-botoes {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.btn-acao {
+    background-color: white;
+    border: 1px solid #d1d5db;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    color: gray;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-acao .mais {
+    font-weight: bold;
+    margin-right: 2px;
+}
+.paineis-container {
+    display: flex;
+    gap: 15px;
+    flex-grow: 1;
+}
+
+.painel {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.painel h3 {
+    font-size: 13px;
+    color: #1f2937;
+    margin-bottom: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.painel-esquerdo {
+    width: 35%;
+}
+
+.busca-documento {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.busca-documento input {
+    flex-grow: 1;
+    padding: 8px 12px;
+    border: 1px solid beige;
+    border-radius: 6px;
+    font-size: 12px;
+    outline: none;
+}
+
+.btn-filtro {
+    background-color: white;
+    border: 1px solid beige;
+    padding: 0 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.lista-documentos {
+    list-style: none;
+    flex-grow: 1;
+}
+
+.doc-item {
+    padding: 12px 10px;
+    border-bottom: 1px solid beige;
+    font-size: 11px;
+    color: #4b5563;
+    cursor: pointer;
+    line-height: 1.4;
+}
+
+.doc-item.selecionado {
+    background-color: white;
+    color: #1e40af;
+    font-weight: 600;
+    border-left: 3px solid blue;
+    padding-left: 7px;
+}
+
+.paginacao {
+    font-size: 11px;
+    color: #9ca3af;
+    margin-top: 15px;
+}
+.painel-direito {
+    width: 65%;
+    gap: 20px;
+}
+
+.tabela-detalhes {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabela-detalhes td {
+    padding: 12px 0;
+    border-bottom: 1px solid #f3f4f6;
+    font-size: 12px;
+    color: #1f2937;
+    vertical-align: top;
+}
+
+.tabela-detalhes .label {
+    width: 25%;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.tabela-detalhes .valor-destaque {
+    font-weight: 600;
+    color: blue;
+}
+
+.bloco-resumo h4 {
+    font-size: 12px;
+    color: #374151;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.bloco-resumo p {
+    font-size: 11px;
+    color: gray;
+    line-height: 1.6;
+    text-align: justify;
+}
